@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Energy Brand</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0b0b0b;
+            color: white;
+        }
+
+        /* NAV */
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            background: #111;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            opacity: 0.8;
+        }
+
+        .nav a:hover {
+            opacity: 1;
+        }
+
+        .logo {
+            font-weight: bold;
+        }
+
+        /* HERO */
+        .hero {
+            padding: 140px 20px 80px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 64px;
+            margin: 0;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            font-size: 22px;
+            opacity: 0.8;
+            margin-top: 15px;
+        }
+
+        .desc {
+            font-size: 16px;
+            opacity: 0.7;
+            margin-top: 10px;
+        }
+
+        .cta {
+            margin-top: 35px;
+            display: inline-block;
+            padding: 14px 30px;
+            background: linear-gradient(90deg, #ff2d2d, #ff7a18);
+            color: white;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        .cta:hover {
+            transform: scale(1.05);
+        }
+
+        /* SECTIONS */
+        .section {
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .card {
+            background: #1a1a1a;
+            padding: 30px;
+            margin: 20px auto;
+            max-width: 600px;
+            border-radius: 12px;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 40px;
+            opacity: 0.6;
+            font-size: 14px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <div class="nav">
+        <div class="logo">YOUR BRAND</div>
+
+        <div>
+            <a href="#product">Product</a>
+            <a href="#product">About</a>
+            <a href="#product">Contact</a>
+        </div>
+    </div>
+
+    <!-- HERO -->
+    <div class="hero">
+        <h1>YOUR BRAND</h1>
+
+        <div class="subtitle">
+            Cheap energy for students. Fast. Strong. Simple.
+        </div>
+
+        <div class="desc">
+            Affordable energy for students who never slow down.
+        </div>
+
+        <a class="cta" href="#product">Learn More</a>
+    </div>
+
+    <!-- PRODUCT SECTION -->
+    <div class="section" id="product">
+
+        <div class="card">
+            <h2>Our Product</h2>
+            <p>
+                A low-cost energy drink designed for students under pressure.
+                Fast energy, clean formula, no unnecessary branding.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Why It Works</h2>
+            <p>
+                Built for long study sessions, exams, and late nights.
+                Affordable pricing with high-performance energy support.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Brand Vision</h2>
+            <p>
+                Make energy drinks accessible to every student without premium pricing.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2026 YOUR BRAND. All rights reserved.
+    </footer>
+
+</body>
+</html>
